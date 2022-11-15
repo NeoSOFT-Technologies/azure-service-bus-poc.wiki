@@ -1,9 +1,9 @@
 ### Description
 
-Azure Service Bus is a messaging service on cloud used to connect any applications, devices, and services running in the cloud to any other applications or services.
+**Azure Service Bus** is a **messaging service** on cloud used to connect any applications, devices, and services running in the cloud to any other applications or services.
 In its simplest form, it is an inbox where a textual message can be placed for later processing in an asynchronous way. That means that the application that places the message in the inbox doesn’t have to wait for the application that processes the message to complete the message processing, thus freeing up the placer to continue its work.
 
-And it is one of its use case i.e. Distributed application,  Azure Service Bus removes the dependency between the sender and consumer, and anyone can be taken offline without disturbing the overall communication. it removes the dependency between the sender and consumer, and anyone can be taken offline without disturbing the overall communication.
+And it is one of its use case i.e. Distributed application,  Azure Service Bus removes the dependency between the sender and consumer, and anyone can be taken offline without disturbing the overall communication.
 
 
 ### Key Benefits of Using Azure Service Bus
