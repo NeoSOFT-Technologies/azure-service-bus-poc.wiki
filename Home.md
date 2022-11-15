@@ -11,10 +11,10 @@ And it is one of its use case i.e. Distributed application,  Azure Service Bus r
 Basically it is a fully managed message broker with message queues and publish-subscribe topics (in a namespace). Service Bus is used to decouple/separate applications and services from each other, providing the following benefits:
 
 
-* Load-balancing work across competing workers : Allow for multiple competing consumers to read from a queue at the same time, each safely obtaining exclusive ownership to specific messages.
+* **Load-balancing** work across competing workers : Allow for multiple competing consumers to read from a queue at the same time, each safely obtaining exclusive ownership to specific messages.
 
-* Safely routing and transferring data and control across service and application boundaries
+* **Safely routing and transferring data** and control across service and application boundaries
 
-* Data is transferred between different applications and services using messages. The data can be any kind of information, including structured data encoded with the common formats such as the following ones: JSON, XML, Apache Avro, Plain Text.
+* **Data is transferred between different applications and services using messages**. The data can be any kind of information, including structured data encoded with the common formats such as the following ones: JSON, XML, Apache Avro, Plain Text.
 
-* Broadcast messages with topics/subscription: You can enable a 1 to N relationship between the sender and consumer using a Service Bus topic/subscription. This gives greater flexibility when there is more than one consumer for the same instance of a message.
+* **Broadcast messages with topics/subscription**: You can enable a 1 to N relationship between the sender and consumer using a Service Bus topic/subscription. This gives greater flexibility when there is more than one consumer for the same instance of a message.
