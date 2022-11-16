@@ -12,5 +12,7 @@ This service offers **FIFO message delivery** to one or more competing consumers
 
 **Step 1:** Create Service Bus on Azure.
 
+ _Click on AllService and then click Integration and select Service Bus._
 ![ServiceBus](https://user-images.githubusercontent.com/87525401/202097154-d7bc165f-2bf1-4d22-819f-b9f1c16d0fc9.png)
 
+Step 2: 
