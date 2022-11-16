@@ -6,3 +6,11 @@ Messages are sent to and received from queues. Queues enable you to store messag
 This service offers **FIFO message delivery** to one or more competing consumers means where the process / request which is received first will be processed first. A key benefit of using queues is to **the producers (senders) and consumers (receivers) don’t have to send and receive messages at the same time**. Furthermore, the producer doesn’t have to wait for a reply from the consumer to continue to process and send messages.
 
 ![ServiceBusQueue](https://user-images.githubusercontent.com/87525401/202092806-22c2f72c-0cfa-484e-b534-7a00c43e4b9a.png)
+
+
+**_Steps to Create Service Bus Queue_**
+
+**Step 1:** Create Service Bus on Azure.
+
+![ServiceBus](https://user-images.githubusercontent.com/87525401/202097154-d7bc165f-2bf1-4d22-819f-b9f1c16d0fc9.png)
+
