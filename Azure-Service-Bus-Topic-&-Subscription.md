@@ -12,7 +12,7 @@ A topic subscription resembles a virtual queue that receives copies of the messa
 
 **_While a queue is often used for point-to-point communication, topics are useful in publish/subscribe scenarios._**
 
-**_Steps to Create Service Bus Queue_**
+**_Steps to Create Service Bus Topis & Subscription_**
 
 **Step 1:** Create Service Bus on Azure.
 
