@@ -29,4 +29,5 @@ A topic subscription resembles a virtual queue that receives copies of the messa
 
 ![Subscription1](https://user-images.githubusercontent.com/80381121/202195429-b5114668-7806-458b-b49f-686c1d8481bd.png)
 
+_Fill the Subscription name and create a Subscription._
 ![Subscription2](https://user-images.githubusercontent.com/80381121/202195459-77547deb-17ce-4e26-9f22-95347b91f661.png)
