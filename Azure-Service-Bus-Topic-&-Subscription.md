@@ -21,6 +21,6 @@ A topic subscription resembles a virtual queue that receives copies of the messa
  _Fill in the details and Click create._
 ![ServiceBusDetails](https://user-images.githubusercontent.com/87525401/202099302-b903e4bf-4b6e-4bc6-b5be-aa4ed130c477.PNG)
 
-**Step 2:** Click on Queue and create a queue.
+**Step 2:** Click on Topics and create a Topic.
 
 ![Topic1](https://user-images.githubusercontent.com/80381121/202193475-64a3650f-f6d7-4521-b606-3c427f4a2f46.png)
