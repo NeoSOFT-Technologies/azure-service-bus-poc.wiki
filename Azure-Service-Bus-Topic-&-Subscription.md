@@ -6,8 +6,7 @@ Publisher sends a message to a topic and one or more subscribers receive a copy 
 
 A topic subscription resembles a virtual queue that receives copies of the messages that are sent to the topic. Consumers receive messages from a subscription identically to the way they receive messages from a queue.
 
-
-![Topics](https://user-images.githubusercontent.com/80381121/202088548-e39144ba-91b1-4a41-84e4-4b8504457f67.png)
+![Topics](https://user-images.githubusercontent.com/80381121/202193388-88c2aeda-d6f9-4eac-b56d-e4d77f0da1dc.png)
 
 
 **_While a queue is often used for point-to-point communication, topics are useful in publish/subscribe scenarios._**
@@ -24,4 +23,4 @@ A topic subscription resembles a virtual queue that receives copies of the messa
 
 **Step 2:** Click on Queue and create a queue.
 
-![QueueServiceBus](https://user-images.githubusercontent.com/87525401/202100538-92d51141-3b5b-4613-8390-e8cd100f49a3.png)
+![Topic1](https://user-images.githubusercontent.com/80381121/202193475-64a3650f-f6d7-4521-b606-3c427f4a2f46.png)
