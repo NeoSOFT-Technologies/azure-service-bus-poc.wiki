@@ -11,8 +11,8 @@
 * [Pub/Sub](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Filtering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 
-### [Azure Service Bus Queue](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+### [Azure Service Bus Queue](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Azure-Service-Bus-Queue)
 
-### [Azure Service Bus Topic & Subscription](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+### [Azure Service Bus Topic & Subscription](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Azure-Service-Bus-Topic-&-Subscription)
 
-### [Azure Service Bus Queues Vs Topics](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+### [Azure Service Bus Queues Vs Topics](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Azure-Service-Bus-Queues-Vs-Topics)
