@@ -2,9 +2,9 @@ Service Bus also has advanced features that enable you to solve more complex mes
 
 * [Scheduled Delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Scheduled-Delivery)
 * [Dead-Lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Dead-Lettering)
-* [Filtering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
-* [Duplicate Detection](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
-* [Auto-Delete On Idle](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+* [Filtering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Filtering)
+* [Duplicate Detection](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Duplicate-Detection)
+* [Auto-Delete On Idle](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Auto-Delete-On-Idle)
 
 
 ### Scheduled Delivery
