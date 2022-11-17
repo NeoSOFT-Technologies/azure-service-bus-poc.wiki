@@ -6,7 +6,7 @@
 
 ### [Azure Service Bus Queues Vs Topics](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Azure-Service-Bus-Queues-Vs-Topics)
 
-### [Features](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+### [Features](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features)
 * [Scheduled delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Dead-lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Transactional processing](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
