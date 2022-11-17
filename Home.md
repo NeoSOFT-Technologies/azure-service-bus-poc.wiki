@@ -21,7 +21,7 @@ Basically it is a fully managed message broker with message queues and publish-s
 
 * **Multi-tenet Cloud Service**: Microsoft Azure Service Bus is a Multi-tenet Messaging Service, which means that the service can be shared and used by multiple users. Each user can create a Namespace(s) and define communication mechanisms within that Namespace.
 
-* S**calability with Asynchronous Communication**: Azure Service Messaging Bus provides Asynchronous Communication patterns to help you scale your business applications more reliably and securely, as well as make them run more smoothly under variable loads.
+* **Scalability with Asynchronous Communication**: Azure Service Messaging Bus provides Asynchronous Communication patterns to help you scale your business applications more reliably and securely, as well as make them run more smoothly under variable loads.
 
-* C**omplex Messaging Workflows Made Easy**: Azure Service Bus makes complicated messaging workflows simple by constructing message topologies with complex routing. You may use this Azure Function Service Bus to send messages to numerous subscribers and spread them out to downstream systems at scale.
+* **Complex Messaging Workflows Made Easy**: Azure Service Bus makes complicated messaging workflows simple by constructing message topologies with complex routing. You may use this Azure Function Service Bus to send messages to numerous subscribers and spread them out to downstream systems at scale.
 Replicate A
