@@ -3,7 +3,6 @@ Service Bus also has advanced features that enable you to solve more complex mes
 * [Scheduled Delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Scheduled-Delivery)
 * [Dead-Lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Dead-Lettering)
 * [Filtering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
-* [Message Ordering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Duplicate Detection](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Auto-Delete On Idle](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 
@@ -46,7 +45,20 @@ It helps to:
 **Subscribers can define which messages they want to receive from a topic.** These messages are specified in the form of one or more [named subscription rules](https://learn.microsoft.com/en-us/azure/service-bus-messaging/topic-filters). For each matching rule condition, the subscription produces a copy of the message, which may be differently annotated for each matching rule.
 
 **Service Bus supports three filter conditions:**
-* **_SQL Filters_** : A SqlFilter holds a SQL-like conditional expression that is evaluated in the broker against the arriving messages' user-defined properties and system properties.
-* **_Boolean filters_** : The TrueFilter and FalseFilter either cause all arriving messages (true) or none of the arriving messages (false) to be selected for the subscription. These two filters derive from the SQL filter.
-* **_Correlation Filters_** : A CorrelationFilter holds a set of conditions that are matched against one or more of an arriving message's user and system properties.
+1. **_SQL Filters_** : A SqlFilter holds a SQL-like conditional expression that is evaluated in the broker against the arriving messages' user-defined properties and system properties.
+1. **_Boolean filters_** : The TrueFilter and FalseFilter either cause all arriving messages (true) or none of the arriving messages (false) to be selected for the subscription. These two filters derive from the SQL filter.
+1. **_Correlation Filters_** : A CorrelationFilter holds a set of conditions that are matched against one or more of an arriving message's user and system properties.
+
+
+### Duplicate Detection
+
+When you enable duplicate detection for a queue or topic, Azure Service Bus keeps a history of all messages sent to the queue or topic for a configure amount of time. During that interval, your queue or topic won't store any duplicate messages. **Enabling this property guarantees exactly once delivery over a user-defined span of time**.
+
+
+### Auto-Delete On Idle
+
+**Auto-delete on idle** enables you to specify an **idle interval** after which the **queue is automatically deleted**. The interval is reset when there is traffic on the queue. The _minimum duration is 5 minutes_.
+
+
+
 
