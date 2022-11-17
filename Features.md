@@ -1,7 +1,7 @@
 Service Bus also has advanced features that enable you to solve more complex messaging problems. They are as follows:
 
-* [Scheduled Delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features)
-* [Dead-Lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+* [Scheduled Delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Scheduled-Delivery)
+* [Dead-Lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features#Dead-Lettering)
 * [Transactional processing](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Message ordering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Expiration (TTL)](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
