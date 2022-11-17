@@ -1,7 +1,7 @@
 Service Bus also has advanced features that enable you to solve more complex messaging problems. They are as follows:
 
 * [Scheduled Delivery](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki/Features)
-* [Dead-lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
+* [Dead-Lettering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Transactional processing](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Message ordering](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
 * [Expiration (TTL)](https://github.com/NeoSOFT-Technologies/azure-service-bus-poc/wiki)
@@ -20,4 +20,27 @@ Unlike regular messages, scheduled messages don’t appear in the queue until th
 Message scheduling is helpful when you want to postpone non-critical yet essential workloads to a later point in time. Then consumers can pick them up after peak hours.
 
 **_For example, you can delay email sending tasks until midnight to save the computational capacity of consumers._**
+
+
+### Dead-Lettering
+
+Every Service Bus Queue will have a secondary sub-queue called **Dead-letter Queues to hold the messages that cannot be delivered to any receiver, or messages that cannot be processed further**. If the receiver has not consumed, the messages with exceptions or errors will automatically be moved to the Dead-letter Queue.
+The dead-letter queue doesn't need to be explicitly created and can't be deleted or managed independent.
+
+It helps to:
+
+* Move the wrong messages to a separate Queue, avoiding the regular Service Bus Queue/Topic to be full of messages that will never be processed.
+* Prevent message loss, as any Service Bus message that cannot be delivered will be collected and stored in the Dead-lettered Queues.
+
+
+**Reasons for Service Bus Message Dead-lettering:**
+
+* The receiver is unavailable for a specific duration due to unexpected downtimes.
+* There might be communication failure, being not able to identify the receiver.
+* Sometimes the receiver would forcefully dead letter a message.
+* Error in the message payload or some system issues.
+* Message not being picked for processing before the time to live is expired.
+* Message processing errors due to exceeding the Maximum delivery count, Header Size, Maximum transfer hop count, etc.
+
+
 
