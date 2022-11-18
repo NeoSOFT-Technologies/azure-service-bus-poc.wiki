@@ -69,11 +69,13 @@ const string queueName = "projectqueue/$DeadLetterQueue";
 
 ![Filter2](https://user-images.githubusercontent.com/80381121/202647044-3f774362-368c-46d7-94e0-66e51df6651f.png)
 
-1. **_Boolean filters_** : The TrueFilter and FalseFilter either **cause all arriving messages (true) or none of the arriving messages (false)** to be selected for the subscription. These two filters derive from the SQL filter.
+
+2. **_Boolean filters_** : The TrueFilter and FalseFilter either **cause all arriving messages (true) or none of the arriving messages (false)** to be selected for the subscription. These two filters derive from the SQL filter.
 
 ![Filter1](https://user-images.githubusercontent.com/80381121/202647028-86bd0c5b-888c-4c48-bf63-c757ddd268b5.png)
 
-1. **_Correlation Filters_** : A CorrelationFilter holds a set of conditions that are matched against one or more of an arriving message's user and system properties.
+
+3. **_Correlation Filters_** : A CorrelationFilter holds a set of conditions that are matched against one or more of an arriving message's user and system properties.
 ![Filter3](https://user-images.githubusercontent.com/80381121/202647046-57de8583-51fb-400f-b3bf-0ae7b4dea6fc.png)
 
 
