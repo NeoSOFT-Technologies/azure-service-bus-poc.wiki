@@ -36,7 +36,7 @@ It helps to:
 * Move the wrong messages to a separate Queue, avoiding the regular Service Bus Queue/Topic to be full of messages that will never be processed.
 * Prevent message loss, as any Service Bus message that cannot be delivered will be collected and stored in the Dead-lettered Queues.
 
-In order to implement Dead-Lettering, we need to enable this while creating queue.
+In order to implement Dead-Lettering, we need to enable this while creating queue or topic.
 
 ![Dead-Lettering1](https://user-images.githubusercontent.com/80381121/202647012-a68c10aa-1fbc-4b7f-8984-f60c318866f0.png)
 
@@ -83,7 +83,7 @@ const string queueName = "projectqueue/$DeadLetterQueue";
 
 When you enable duplicate detection for a queue or topic, Azure Service Bus keeps a history of all messages sent to the queue or topic for a configure amount of time. During that interval, your queue or topic won't store any duplicate messages. **Enabling this property guarantees exactly once delivery over a user-defined span of time**.
 
-In order to implement Duplicate Detection, we need to enable this while creating queue and set the required time.
+In order to implement Duplicate Detection, we need to enable this while creating queue or topic and set the required time.
 
 ![Duplicate-Detection](https://user-images.githubusercontent.com/80381121/202647017-356ae5b1-82f7-4dd3-8238-b675006d6e31.png)
 
@@ -91,7 +91,7 @@ In order to implement Duplicate Detection, we need to enable this while creating
 
 **Auto-delete on idle** enables you to specify an **idle interval** after which the **queue is automatically deleted**. The interval is reset when there is traffic on the queue. The _minimum duration is 5 minutes_.
 
-In order to implement Auto-Delete On Idle, we need to enable this while creating queue or can set like below;
+In order to implement Auto-Delete On Idle, we need to enable this while creating queue/topic or can set like below;
 
 ![Auto-Delete1](https://user-images.githubusercontent.com/80381121/202647008-0bafca0d-a048-4137-9e41-9474fdbd196d.png)
 
