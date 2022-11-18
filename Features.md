@@ -36,7 +36,7 @@ It helps to:
 * Move the wrong messages to a separate Queue, avoiding the regular Service Bus Queue/Topic to be full of messages that will never be processed.
 * Prevent message loss, as any Service Bus message that cannot be delivered will be collected and stored in the Dead-lettered Queues.
 
-In order to implement this, we need to enable this while creating queue.
+In order to implement Dead-Lettering, we need to enable this while creating queue.
 
 ![Dead-Lettering1](https://user-images.githubusercontent.com/80381121/202647012-a68c10aa-1fbc-4b7f-8984-f60c318866f0.png)
 
