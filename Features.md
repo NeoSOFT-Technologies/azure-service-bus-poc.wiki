@@ -36,6 +36,19 @@ It helps to:
 * Move the wrong messages to a separate Queue, avoiding the regular Service Bus Queue/Topic to be full of messages that will never be processed.
 * Prevent message loss, as any Service Bus message that cannot be delivered will be collected and stored in the Dead-lettered Queues.
 
+In order to implement this, we need to enable this while creating queue.
+
+![Dead-Lettering1](https://user-images.githubusercontent.com/80381121/202647012-a68c10aa-1fbc-4b7f-8984-f60c318866f0.png)
+
+We can see the Dead-Lettered message like below;
+
+![Dead-Lettering2](https://user-images.githubusercontent.com/80381121/202647013-7d27ea36-813d-4612-bdf5-7c072278e0e3.png)
+
+**In order to read the messages from the Dead-letter queue** for analyzing purposes, you just need to change the queue name as below:
+
+```bash
+const string queueName = "projectqueue/$DeadLetterQueue";
+```
 
 **Reasons for Service Bus Message Dead-lettering:**
 
@@ -53,18 +66,35 @@ It helps to:
 
 **Service Bus supports three filter conditions:**
 1. **_SQL Filters_** : A SqlFilter holds a SQL-like conditional expression that is evaluated in the broker against the arriving messages' user-defined properties and system properties.
-1. **_Boolean filters_** : The TrueFilter and FalseFilter either cause all arriving messages (true) or none of the arriving messages (false) to be selected for the subscription. These two filters derive from the SQL filter.
+
+![Filter2](https://user-images.githubusercontent.com/80381121/202647044-3f774362-368c-46d7-94e0-66e51df6651f.png)
+
+1. **_Boolean filters_** : The TrueFilter and FalseFilter either **cause all arriving messages (true) or none of the arriving messages (false)** to be selected for the subscription. These two filters derive from the SQL filter.
+
+![Filter1](https://user-images.githubusercontent.com/80381121/202647028-86bd0c5b-888c-4c48-bf63-c757ddd268b5.png)
+
 1. **_Correlation Filters_** : A CorrelationFilter holds a set of conditions that are matched against one or more of an arriving message's user and system properties.
+![Filter3](https://user-images.githubusercontent.com/80381121/202647046-57de8583-51fb-400f-b3bf-0ae7b4dea6fc.png)
 
 
 ### Duplicate Detection
 
 When you enable duplicate detection for a queue or topic, Azure Service Bus keeps a history of all messages sent to the queue or topic for a configure amount of time. During that interval, your queue or topic won't store any duplicate messages. **Enabling this property guarantees exactly once delivery over a user-defined span of time**.
 
+In order to implement Duplicate Detection, we need to enable this while creating queue and set the required time.
+
+![Duplicate-Detection](https://user-images.githubusercontent.com/80381121/202647017-356ae5b1-82f7-4dd3-8238-b675006d6e31.png)
 
 ### Auto-Delete On Idle
 
 **Auto-delete on idle** enables you to specify an **idle interval** after which the **queue is automatically deleted**. The interval is reset when there is traffic on the queue. The _minimum duration is 5 minutes_.
+
+In order to implement Auto-Delete On Idle, we need to enable this while creating queue or can set like below;
+
+![Auto-Delete1](https://user-images.githubusercontent.com/80381121/202647008-0bafca0d-a048-4137-9e41-9474fdbd196d.png)
+
+Fill the duration as required.
+![Auto-Delete2](https://user-images.githubusercontent.com/80381121/202647010-36692b28-27f5-42d1-bb59-fbef9b57d34a.png)
 
 
 
