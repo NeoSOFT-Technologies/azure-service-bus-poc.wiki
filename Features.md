@@ -20,8 +20,10 @@ Message scheduling is helpful when you want to postpone non-critical yet essenti
 
 In order to implement this, we need to _comment SendSync method and call ScheduleMessageAsync_ which expects a message and schedule time.
 
-` DateTimeOffset scheduleTime = DateTime.UtcNow.AddMinutes(2);`
- `await queueClient.ScheduleMessageAsync(message, scheduleTime);`
+```bash
+ DateTimeOffset scheduleTime = DateTime.UtcNow.AddMinutes(2);
+ await queueClient.ScheduleMessageAsync(message, scheduleTime);
+```
 
 
 ### Dead-Lettering
